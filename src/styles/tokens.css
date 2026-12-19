@@ -1,0 +1,195 @@
+/* Apex Dental & Implant Studio, Stage 1 tokens. DNA P15-S00-H06-N04-M09-F05-O04.
+   Every colour is a space separated R G B triplet. Pure black is banned. */
+
+/* ---------- 1. clinical-porcelain (default) ---------- */
+:root,
+:root[data-palette="clinical-porcelain"] {
+  color-scheme: light;
+  --surface-canvas: 248 250 251; --surface-recessed: 238 242 246; --surface-card: 255 255 255;
+  --surface-float: 255 255 255; --surface-modal: 255 255 255;
+  --text-primary: 11 25 38; --text-secondary: 71 85 105;
+  --accent-primary: 13 116 144; --accent-secondary: 180 142 92;
+  --border-hairline: 15 23 42; --on-accent: 255 255 255; --shadow-ink: 11 25 38; --rim: 255 255 255;
+  --rim-a: 0.7;
+}
+.dark:root,
+.dark:root[data-palette="clinical-porcelain"] {
+  color-scheme: dark;
+  --surface-canvas: 9 15 21; --surface-recessed: 14 22 30; --surface-card: 19 29 40;
+  --surface-float: 24 37 50; --surface-modal: 30 45 61;
+  --text-primary: 241 245 249; --text-secondary: 148 163 184;
+  --accent-primary: 56 189 248; --accent-secondary: 214 179 130;
+  --border-hairline: 255 255 255; --on-accent: 9 15 21; --shadow-ink: 4 8 14; --rim: 255 255 255;
+  --rim-a: 0.08;
+}
+
+/* ---------- 2. botanical-derm ---------- */
+:root[data-palette="botanical-derm"] {
+  color-scheme: light;
+  --surface-canvas: 250 248 245; --surface-recessed: 242 238 232; --surface-card: 255 254 252;
+  --surface-float: 255 254 252; --surface-modal: 255 255 255;
+  --text-primary: 28 25 23; --text-secondary: 87 83 78;
+  --accent-primary: 45 90 76; --accent-secondary: 184 125 99;
+  --border-hairline: 28 25 23; --on-accent: 255 254 252; --shadow-ink: 28 25 23; --rim: 255 255 255;
+  --rim-a: 0.7;
+}
+.dark:root[data-palette="botanical-derm"] {
+  color-scheme: dark;
+  --surface-canvas: 16 18 17; --surface-recessed: 22 25 23; --surface-card: 28 32 30;
+  --surface-float: 35 40 37; --surface-modal: 42 48 45;
+  --text-primary: 245 242 237; --text-secondary: 168 162 158;
+  --accent-primary: 110 189 162; --accent-secondary: 217 159 134;
+  --border-hairline: 255 255 255; --on-accent: 16 18 17; --shadow-ink: 8 10 9; --rim: 255 255 255;
+  --rim-a: 0.08;
+}
+
+/* ---------- 3. serene-ivf ---------- */
+:root[data-palette="serene-ivf"] {
+  color-scheme: light;
+  --surface-canvas: 249 248 252; --surface-recessed: 240 238 247; --surface-card: 255 255 255;
+  --surface-float: 255 255 255; --surface-modal: 255 255 255;
+  --text-primary: 24 24 37; --text-secondary: 82 82 104;
+  --accent-primary: 79 70 156; --accent-secondary: 196 135 122;
+  --border-hairline: 24 24 37; --on-accent: 255 255 255; --shadow-ink: 24 24 37; --rim: 255 255 255;
+  --rim-a: 0.7;
+}
+.dark:root[data-palette="serene-ivf"] {
+  color-scheme: dark;
+  --surface-canvas: 14 14 22; --surface-recessed: 20 20 31; --surface-card: 27 27 41;
+  --surface-float: 34 34 52; --surface-modal: 42 42 64;
+  --text-primary: 244 243 250; --text-secondary: 161 161 186;
+  --accent-primary: 165 158 242; --accent-secondary: 229 170 157;
+  --border-hairline: 255 255 255; --on-accent: 14 14 22; --shadow-ink: 7 7 13; --rim: 255 255 255;
+  --rim-a: 0.08;
+}
+
+/* ---------- 4. obsidian-gala ---------- */
+:root[data-palette="obsidian-gala"] {
+  color-scheme: light;
+  --surface-canvas: 250 248 244; --surface-recessed: 241 236 228; --surface-card: 255 254 252;
+  --surface-float: 255 254 252; --surface-modal: 255 255 255;
+  --text-primary: 20 17 15; --text-secondary: 92 84 76;
+  --accent-primary: 133 96 42; --accent-secondary: 107 33 52;
+  --border-hairline: 20 17 15; --on-accent: 255 254 252; --shadow-ink: 20 17 15; --rim: 255 255 255;
+  --rim-a: 0.7;
+}
+.dark:root[data-palette="obsidian-gala"] {
+  color-scheme: dark;
+  --surface-canvas: 13 11 11; --surface-recessed: 20 17 17; --surface-card: 28 24 23;
+  --surface-float: 36 31 30; --surface-modal: 45 39 37;
+  --text-primary: 247 243 237; --text-secondary: 175 165 155;
+  --accent-primary: 224 185 119; --accent-secondary: 219 112 147;
+  --border-hairline: 255 255 255; --on-accent: 13 11 11; --shadow-ink: 6 5 5; --rim: 255 255 255;
+  --rim-a: 0.08;
+}
+
+/* ---------- Base ---------- */
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background-color: rgb(var(--surface-canvas));
+  color: rgb(var(--text-primary));
+  line-height: 1.65;
+}
+h1, h2, h3, .apex-display { line-height: 1.35; letter-spacing: 0; }
+html[lang="en"] .apex-display { letter-spacing: -0.015em; }
+:focus-visible { outline: 2px solid rgb(var(--accent-primary)); outline-offset: 2px; }
+.apex-num { font-family: var(--font-jetbrains-mono), ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+/* ---------- Elevation ladder: canvas < recessed < card < float < modal ---------- */
+.apex-hairline { box-shadow: 0 0 0 0.5px rgb(var(--border-hairline) / 0.18); }
+.dark .apex-hairline {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 0 0 0.5px rgb(var(--border-hairline) / 0.12);
+}
+.apex-card {
+  background-color: rgb(var(--surface-card));
+  box-shadow: 0 0 0 0.5px rgb(var(--border-hairline) / 0.14), 0 1px 2px rgb(var(--shadow-ink) / 0.05),
+    0 14px 30px -20px rgb(var(--shadow-ink) / 0.22);
+}
+.dark .apex-card {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 0 0 0.5px rgb(var(--border-hairline) / 0.1),
+    0 16px 32px -20px rgb(var(--shadow-ink) / 0.7);
+}
+.apex-float {
+  background-color: rgb(var(--surface-float));
+  box-shadow: 0 0 0 0.5px rgb(var(--border-hairline) / 0.16), 0 2px 4px rgb(var(--shadow-ink) / 0.06),
+    0 18px 36px -18px rgb(var(--shadow-ink) / 0.3);
+}
+.dark .apex-float {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 0 0 0.5px rgb(var(--border-hairline) / 0.12),
+    0 20px 40px -18px rgb(var(--shadow-ink) / 0.8);
+}
+.apex-modal {
+  background-color: rgb(var(--surface-modal));
+  box-shadow: 0 0 0 0.5px rgb(var(--border-hairline) / 0.18), 0 4px 8px rgb(var(--shadow-ink) / 0.08),
+    0 28px 60px -24px rgb(var(--shadow-ink) / 0.4);
+}
+.dark .apex-modal {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 0 0 0.5px rgb(var(--border-hairline) / 0.14),
+    0 30px 60px -24px rgb(var(--shadow-ink) / 0.9);
+}
+.apex-rim { box-shadow: inset 0 1px 0 0 rgb(var(--rim) / var(--rim-a)); }
+
+/* ---------- Radial View Transition (palette and light/dark wipe) ---------- */
+::view-transition-old(root),
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 9999; }
+
+/* ---------- TactileButton sheen ---------- */
+.apex-tactile { position: relative; overflow: hidden; isolation: isolate; -webkit-tap-highlight-color: transparent; }
+.apex-tactile::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.28) 50%, transparent 70%);
+  transform: translateX(-100%);
+}
+@media (hover: hover) {
+  .apex-tactile:hover::after { transform: translateX(100%); transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1); }
+}
+
+/* ---------- Zero CLS skeleton ---------- */
+.apex-shimmer { position: relative; overflow: hidden; }
+.apex-shimmer::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgb(var(--surface-card) / 0.75), transparent);
+  transform: translateX(-100%); animation: apex-shimmer 1.4s ease-in-out infinite;
+}
+@keyframes apex-shimmer { to { transform: translateX(100%); } }
+
+/* ---------- Bespoke SVG stroke draw (elements must carry pathLength="1") ---------- */
+.apex-stroke { stroke-dasharray: 1; stroke-dashoffset: 0; animation: apex-draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes apex-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* ---------- Enamel and Crown Inspector: touch default, pointer override ---------- */
+.apex-inspector { --mx: 50%; --my: 50%; --split: 50%; touch-action: pan-y; position: relative; overflow: hidden; }
+.apex-inspector-after { clip-path: inset(0 calc(100% - var(--split)) 0 0); will-change: clip-path; }
+.apex-inspector-split-line {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 100%; pointer-events: none;
+  border-right: 2px solid rgb(var(--accent-primary)); transform: translateX(calc(var(--split) - 100%));
+}
+.apex-inspector-lens {
+  display: none; position: absolute; left: 0; top: 0; width: 192px; height: 192px; border-radius: 9999px;
+  border: 1.5px solid rgb(var(--accent-primary)); pointer-events: none;
+  box-shadow: 0 0 0 1px rgb(var(--surface-card) / 0.8);
+  transform: translate3d(calc(var(--mx) - 96px), calc(var(--my) - 96px), 0);
+}
+.apex-hint-hover { display: none; }
+@media (hover: hover) {
+  .apex-inspector { cursor: crosshair; touch-action: auto; }
+  .apex-inspector-after { clip-path: circle(96px at var(--mx) var(--my)); }
+  .apex-inspector-split-line { display: none; }
+  .apex-inspector-lens { display: block; }
+  .apex-touch-only, .apex-hint-touch { display: none !important; }
+  .apex-hint-hover { display: inline; }
+}
+@media (hover: none) {
+  .apex-inspector-after { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .apex-stroke { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; }
+  .apex-shimmer::after { animation: none; }
+  .apex-tactile:hover::after { transition: none; }
+  html { scroll-behavior: auto; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: 0.001s; }
+}
